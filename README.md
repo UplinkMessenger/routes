@@ -1,4 +1,4 @@
-[![Uplink Routes · View the latest CI results](https://raw.githubusercontent.com/UplinkMessenger/Uplink/project-status/routes.svg)](https://uplinkmessenger.com/tests/?repo=routes)
+[![Uplink Routes · View the latest CI results](https://raw.githubusercontent.com/UplinkMessenger/Uplink/project-status/routes.svg)](https://uplinkmessenger.com/tests/?repo=uplink-routes)
 
 Send messages without internet access over local Wi-Fi or Meshtastic radios.
 
