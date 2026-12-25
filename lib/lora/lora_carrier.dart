@@ -23,7 +23,7 @@ abstract class MeshLink {
   String get label;
 }
 
-/// The route over LoRa radio, through a Meshtastic board this device is linked to (docs/LORA.md): no internet, no
+/// The route over LoRa radio, through a Meshtastic board this device is linked to (docs/network/lora.md): no internet, no
 /// phone network, a few kilometres from board to board and further by the mesh's other boards.
 ///
 /// It carries Uplink's packets as they are, sealed before they reach it, on Meshtastic's PRIVATE_APP port; the board

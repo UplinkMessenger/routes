@@ -1,6 +1,6 @@
 import 'dart:typed_data';
 
-/// The little of Meshtastic's client protocol the LoRa route speaks (docs/LORA.md): the frames a Meshtastic board's
+/// The little of Meshtastic's client protocol the LoRa route speaks (docs/network/lora.md): the frames a Meshtastic board's
 /// serial and TCP API carry, and the few protobuf messages in them that matter here, written by hand so the app takes
 /// on no protobuf package. Field numbers are meshtastic/protobufs' mesh.proto (checked against the Python client's
 /// generated code, firmware 2.7).

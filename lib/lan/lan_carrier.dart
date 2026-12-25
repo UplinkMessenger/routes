@@ -64,7 +64,7 @@ class LanLinked {
 }
 
 /// The local network route (GMFB-24: "A LAN route: two devices on the same network find each other (mDNS or similar)
-/// and exchange sealed packets directly"; docs/network.md). Straight between this device and the devices of its own
+/// and exchange sealed packets directly"; docs/network/routes.md). Straight between this device and the devices of its own
 /// account and its friends that are on the same Wi-Fi or wired network, with no server and no internet: it comes
 /// after the relay and the direct route in the order (Switchboard.order), the way through when neither can carry
 /// something, and by itself when there is no internet at all.
